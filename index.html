@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Öğrenci Simülatör</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading">
+  <h1>Öğrenci Simülatör</h1>
+  <div class="loader"></div>
+</div>
+
+<div id="game">
+  <canvas id="world"></canvas>
+
+  <div id="hud">
+    <div class="stats">
+      <div>💰 <span id="money">150</span> TL</div>
+      <div>🎂 <span id="age">12</span> yaş</div>
+      <div>🧠 Zeka <span id="brain">80</span></div>
+    </div>
+    <div class="bars">
+      <label>❤️ <span id="healthText">100</span><div class="bar"><i id="health"></i></div></label>
+      <label>🍔 <span id="foodText">100</span><div class="bar"><i id="food"></i></div></label>
+      <label>💧 <span id="waterText">100</span><div class="bar"><i id="water"></i></div></label>
+    </div>
+    <div id="location">Mahalle</div>
+  </div>
+
+  <div id="leftControls">
+    <div id="stick"><div id="knob"></div></div>
+    <button id="run">KOŞ</button>
+    <div id="vehicleSteer" class="hidden">
+      <button id="left">◀</button><button id="right">▶</button>
+    </div>
+  </div>
+
+  <div id="rightControls">
+    <button id="interact">ETKİLEŞİM</button>
+    <button id="action">KONUŞ</button>
+    <button id="gas" class="hidden">GAZ</button>
+    <button id="brake" class="hidden">FREN</button>
+    <button id="menuBtn">☰</button>
+  </div>
+
+  <div id="panel" class="hidden">
+    <button class="close" onclick="closePanel()">✖</button>
+    <h2 id="panelTitle">Menü</h2>
+    <div id="panelContent"></div>
+  </div>
+
+  <div id="message"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
